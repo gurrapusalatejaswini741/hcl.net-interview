@@ -1,5 +1,5 @@
 /** API client communicating securely with the FastAPI backend (never exposes Gemini keys). */
-const BASE_URL = '/api';
+const BASE_URL = "https://hcl-net-interview.onrender.com/api";
 
 async function request(path, options = {}) {
   const res = await fetch(`${BASE_URL}${path}`, {
